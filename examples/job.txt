@@ -1,0 +1,5 @@
+Role: Analytics Engineer
+Company: Example Rail
+Required: Python, SQL, PostgreSQL
+Preferred: Docker, Airflow
+Build dashboards for transport planners.

@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "identity": {
+    "name": "Alex Morgan",
+    "email": "alex@example.org",
+    "location": "Portland, OR",
+    "phone": "",
+    "links": [
+      {
+        "label": "Portfolio",
+        "url": "https://example.org/"
+      }
+    ],
+    "source": "Fictional example",
+    "status": "confirmed"
+  },
+  "facts": [
+    {
+      "id": "summary",
+      "type": "summary",
+      "value": "Data analyst working with SQL and Python to make transit data easier to use. Builds dashboards and checks reporting pipelines for missing or duplicated records.",
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "role",
+      "type": "experience",
+      "value": {
+        "role": "Data Analyst",
+        "organization": "Northline Transit (Demo)",
+        "start": "2023-04",
+        "end": null,
+        "work": "Built a weekly service dashboard in Python and SQL to help planners compare scheduled and actual arrival times."
+      },
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "assistant",
+      "type": "experience",
+      "value": {
+        "role": "Research Assistant",
+        "organization": "Example City Lab",
+        "start": "2021-06",
+        "end": "2023-03",
+        "work": "Cleaned survey responses and mapped gaps in bus service across neighborhoods using public timetable data."
+      },
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "degree",
+      "type": "education",
+      "value": {
+        "degree": "BSc in Statistics",
+        "institution": "Example University",
+        "actualGraduation": "May 2021"
+      },
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "skills",
+      "type": "skills",
+      "value": [
+        "Python",
+        "SQL",
+        "JavaScript",
+        "Pandas",
+        "PostgreSQL",
+        "React",
+        "Git",
+        "Docker",
+        "Data Analysis",
+        "Statistics",
+        "Data Modeling"
+      ],
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "ridership",
+      "type": "project",
+      "value": {
+        "name": "Ridership Explorer",
+        "details": [
+          "Joined daily station counts with a calendar of service changes to explain shifts in ridership.",
+          "Added interactive filters for route, station and day of week."
+        ],
+        "stack": [
+          "Python",
+          "PostgreSQL",
+          "React"
+        ]
+      },
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "checks",
+      "type": "project",
+      "value": {
+        "name": "Timetable Quality Checks",
+        "details": [
+          "Wrote tests that flag duplicate stops and impossible transfer times before a new schedule goes live."
+        ],
+        "stack": [
+          "Python",
+          "Pandas",
+          "Docker"
+        ]
+      },
+      "status": "confirmed",
+      "source": "Fictional example"
+    },
+    {
+      "id": "award",
+      "type": "activity",
+      "value": "Organized monthly map workshops for the Example City open data group.",
+      "status": "confirmed",
+      "source": "Fictional example"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.env*
+!.env.example
+node_modules/
+dist/
+exports/
+tmp/
+data/
+reference/
+*.pdf
+*.docx
+
+# Local setup, scratch files, and original project material
+.local-history/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+coverage/
+playwright-report/
+test-results/
